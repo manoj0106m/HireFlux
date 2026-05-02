@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HireFlux</title>
+</head>
+<body>
+  <h1>HireFlux</h1>
+  <button onclick="load()">Check Backend</button>
+  <p id="result"></p>
+
+  <script>
+    async function load() {
+      const res = await fetch("https://YOUR_BACKEND_URL/api/");
+      const data = await res.json();
+      document.getElementById("result").innerText = data.message;
+    }
+  </script>
+</body>
+</html>
